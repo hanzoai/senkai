@@ -1,5 +1,7 @@
 # Sekai-1 Alpha — API Cookbook
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/senkai&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/senkai&ref=main&action=edit)
+
 API-only examples for Hanzo's proprietary Sekai model. **Alpha only.** Model implementation, training, checkpoints, datasets and detailed evaluations are maintained privately. This repository contains clients, application-owned input preparation and forwarding gateways.
 
 **Hosted availability:** activation of Sekai at `api.hanzo.ai/v1/worlds` has not been completed. A GET response there currently describes Hanzo World, a different product; the model-creation POST was checked and returned 405. Use an explicitly enabled alpha deployment. These examples do not imply a hosted launch.
