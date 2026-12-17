@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   clients:
-    runs-on: ubuntu-latest
+    runs-on: linux-amd64
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +23,7 @@ jobs:
           g++ -I/tmp/curl-8.12.1/include -fsyntax-only clients/cpp/main.cpp
           javac -d /tmp/sekai-java clients/java/Sekai.java
   rust:
-    runs-on: ubuntu-latest
+    runs-on: linux-amd64
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
